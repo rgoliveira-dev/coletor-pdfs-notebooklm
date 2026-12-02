@@ -132,7 +132,7 @@ uname -m  # arm64 = Apple Silicon | x86_64 = Intel (ambos funcionam)
 **Baixar o projeto e instalar as dependências:**
 
 ```bash
-git clone https://github.com/TrueBrick/coletor-pdfs-notebooklm.git
+git clone https://github.com/rgoliveira-dev/coletor-pdfs-notebooklm.git
 cd coletor-pdfs-notebooklm
 npm install
 cp .env.example .env
@@ -159,7 +159,7 @@ npm -v
 **Baixar o projeto e instalar as dependências:**
 
 ```powershell
-git clone https://github.com/TrueBrick/coletor-pdfs-notebooklm.git
+git clone https://github.com/rgoliveira-dev/coletor-pdfs-notebooklm.git
 cd coletor-pdfs-notebooklm
 npm install
 Copy-Item .env.example .env
